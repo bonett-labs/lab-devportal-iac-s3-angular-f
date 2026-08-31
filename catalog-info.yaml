@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: lab-devportal-iac-s3-angular-f
+  description: "Bucket S3 de teste (develop), criado pelo template angular-s3-devportal-teste"
+  annotations:
+    github.com/project-slug: bonett-labs/lab-devportal-iac-s3-angular-f
+    devportal.io/github-workflow: devops-terraform-apply.yaml
+    devportal.io/github-branch: develop
+spec:
+  type: s3-bucket
+  owner: platform-team
